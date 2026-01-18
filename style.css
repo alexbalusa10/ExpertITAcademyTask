@@ -1,0 +1,62 @@
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  background-color: #524E4E;
+}
+
+
+h1 {
+  color: #31F527;          
+  font-size: 60px;          
+  font-family: sans-serif;
+  text-align: center;       
+  margin-top: 100px;        
+  margin-bottom: 80px;     
+  letter-spacing: 5px;    
+}
+
+
+p {
+  font-size: 30px;          
+  color: white;             
+  text-align: center;        
+  margin-top: 1px;         
+  margin-bottom: 50px;     
+  letter-spacing: 2px;      
+}
+
+
+#scor {
+  font-size: 20px;                
+  margin: 20px auto;               
+  color: white;                    
+  background-color: #333;          
+  padding: 20px 40px;              
+  border: 3px solid #f92374;     
+  text-align: center;             
+  width: fit-content;      
+}
+
+#scor p {
+  margin: 10px 0;                  
+  font-weight: bold;              
+}
+
+
+.butoane button {
+  font-size: 30px;
+  margin: 20px;
+  padding: 10px 20px;
+  transition: 0.2s;
+}
+
+.butoane button:hover {
+  background-color: #f92374;
+  color: white;
+}
+
+
+#mesajRunda {
+  font-size: 30px;
+  margin-top: 20px;
+}
